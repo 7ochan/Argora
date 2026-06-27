@@ -71,7 +71,7 @@ when Google changes its markup.
 ## Prerequisites
 
 - **Python 3.10+** (the repo's venv was built with 3.14; anything 3.10+ is fine).
-- **git** with access to this repo (`kunthive-Labs/Argora`).
+- **git** with access to this repo.
 - For the DB push / outreach write-back (optional): the **KunthiveOS** repo
   checked out as a sibling, or a Postgres connection string. See
   *"Connect the KunthiveOS database"* below.
@@ -82,7 +82,7 @@ when Google changes its markup.
 
 ```bash
 # 1. Clone
-git clone git@github.com:kunthive-Labs/Argora.git maps-lead-finder
+git clone https://github.com/7ochan/Argora.git maps-lead-finder
 cd maps-lead-finder
 
 # 2. Create + activate a virtualenv
