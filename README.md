@@ -270,3 +270,7 @@ Postgres 16. Full mapping + guarantees: **SCHEMA.md**.
 `compass/crawler-google-places`). This repo is the **free Playwright** version.
 `analyze.py` here is column-compatible with that repo's Apify JSON, so you can
 mix sources.
+
+---
+
+Maintained by [@7ochan](https://github.com/7ochan)
